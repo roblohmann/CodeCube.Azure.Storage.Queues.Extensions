@@ -1,7 +1,7 @@
 ﻿using Azure.Storage.Queues.Models;
 using System;
 using System.Text;
-using CodeCube.Core.Exentions;
+using CodeCube.Core.Extensions;
 
 namespace CodeCube.Azure.Storage.Queues.Extensions
 {

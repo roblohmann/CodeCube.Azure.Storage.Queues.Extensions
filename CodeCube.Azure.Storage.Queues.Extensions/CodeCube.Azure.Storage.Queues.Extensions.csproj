@@ -1,21 +1,23 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
+
   <PropertyGroup>
-	  <TargetFrameworks>netstandard2.1;net6.0;net7.0;net8.0;net9.0</TargetFrameworks>
-	  <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
     <Nullable>enable</Nullable>
-	<Authors>Rob Lohmann</Authors>
-	<Description>Library with utilities and wrappers around commonly used stuff in Microsoft Azure Storages</Description>
-	<PackageIconUrl>https://github.com/roblohmann/CodeCube.Azure.Storage.Queues.Extensions/blob/main/nuget-icon.png?raw=true</PackageIconUrl>
-	<RepositoryUrl>https://github.com/roblohmann/CodeCube.Azure.Storage.Queues.Extensions</RepositoryUrl>
-	<Copyright>Copyright Rob Lohmann 2025 - 2026</Copyright>
-	<PackageTags>azure queue extensions</PackageTags>
-	<GenerateDocumentationFile>True</GenerateDocumentationFile>
-	<DocumentationFile>CodeCube.Azure.Storage.Queues.Extensions.xml</DocumentationFile>
+    <Description>Library with utilities and wrappers around commonly used stuff in Microsoft Azure Storages</Description>
+    <PackageIcon>nuget-icon.png</PackageIcon>
+    <Copyright>Copyright Rob Lohmann 2021 - 2026</Copyright>
+    <PackageTags>azure queue extensions</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Azure.Storage.Queues" Version="12.8.0" />
-    <PackageReference Include="System.Text.Json" Version="9.0.6" />
-    <PackageReference Include="CodeCube.Core.Extensions" Version="9.0.2" />
-  </ItemGroup>  
+    <PackageReference Include="Azure.Storage.Queues" />
+    <PackageReference Include="CodeCube.Core.Extensions" />
+    <PackageReference Include="System.Text.Json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../nuget-icon.png" Pack="true" Visible="false" PackagePath="" />
+  </ItemGroup>
+
 </Project>
