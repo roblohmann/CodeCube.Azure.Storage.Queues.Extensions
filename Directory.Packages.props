@@ -1,0 +1,15 @@
+<Project>
+
+  <!-- Central Package Management: alle NuGet-versies van deze repository staan hier. Projecten verwijzen alleen nog naar de package-naam. -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageVersion Include="Azure.Storage.Queues" Version="12.28.2" />
+    <PackageVersion Include="CodeCube.Core.Extensions" Version="9.0.5" />
+    <!-- 10.0.x tot en met 10.0.15 is kwetsbaar (GHSA-jhxf-6qff-p2jg, GHSA-mr7c-36pq-2g89). -->
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
+  </ItemGroup>
+
+</Project>
